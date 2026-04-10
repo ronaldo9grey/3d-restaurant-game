@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D 餐厅经营大师</title>
+  </head>
+  <body class="overflow-hidden bg-black">
+    <div id="game-container" class="relative w-screen h-screen">
+      <canvas id="renderCanvas" class="w-full h-full block"></canvas>
+      <!-- UI 覆盖层 -->
+      <div id="ui-overlay" class="absolute inset-0 pointer-events-none"></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
